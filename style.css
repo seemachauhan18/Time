@@ -1,0 +1,26 @@
+ body {
+            margin: 0;
+            background: radial-gradient(circle at top, #1a1a1a, #000);
+            color: #00ffcc;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        #root {
+            font-size: 100px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* Glass effect */
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 40px rgba(0, 255, 204, 0.4);
+            border-radius: 20px;
+            margin: 40px;
+            text-shadow: 
+                0 0 10px #00ffcc,
+                0 0 20px #00ffcc;
+        }
